@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Farming - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            color: #333;
+        }
+
+        .product-title {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #2E8B57;
+        }
+
+        .product-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2E8B57;
+            margin-bottom: 5px;
+        }
+
+        .product-quantity {
+            color: #666;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="Mainpage.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="main-content">
+        <h2 class="section-title">Our Organic Products</h2>
+        
+        <div class="products-container">
+            <div class="product-card">
+                <img src="C:\Users\gajul\OneDrive\Desktop\VC.jpg" alt="Vermi Compost" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Premium Vermi Compost</h3>
+                    <p class="product-price">500 Rupees</p>
+                    <p class="product-quantity">Quantity: 5kg</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C:\Users\gajul\OneDrive\Desktop\N.jpg" alt="Neem Oil" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Pure Neem Oil</h3>
+                    <p class="product-price">300 Rupees</p>
+                    <p class="product-quantity">Quantity: 500ml</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="C:\Users\gajul\OneDrive\Desktop\BM.jpg" alt="Organic Fertilizer" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Bone Meal Organic Fertilizer</h3>
+                    <p class="product-price">100 Rupees</p>
+                    <p class="product-quantity">Quantity: 1kg</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Organic Farming. All rights reserved.
+    </footer>
+</body>
+</html>
